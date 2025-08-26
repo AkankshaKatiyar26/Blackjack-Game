@@ -1,0 +1,35 @@
+body {
+  background-color: darkgreen;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 30px;
+  font-size: 40px;
+  color: gold;
+}
+
+p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+button {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: orange;
+}
